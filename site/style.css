@@ -42,7 +42,7 @@ section{padding:34px 0}
 /* 任務卡 */
 .tasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .task{border-radius:22px;padding:20px 20px 0;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(181,131,90,.25);box-shadow:0 6px 18px rgba(110,80,50,.08)}
-.task:nth-child(1){background:url(/img/pattern/leaf-pink.svg) 0 0/150px,var(--pink)}.task:nth-child(2){background:url(/img/pattern/leaf-sage.svg) 30px 20px/150px,var(--sage)}.task:nth-child(3){background:url(/img/pattern/leaf-peach.svg) 60px 40px/150px,var(--peach)}
+.task:nth-child(1){background:url(/img/pattern/paw-pink.svg) 0 0/150px,var(--pink)}.task:nth-child(2){background:url(/img/pattern/leaf-sage.svg) 30px 20px/150px,var(--sage)}.task:nth-child(3){background:url(/img/pattern/star-peach.svg) 20px 10px/150px,var(--peach)}
 .task h3{display:inline-block;background:rgba(251,245,236,.75);border-radius:10px;padding:2px 8px;margin-left:-8px}
 .task h3{font-size:21px}
 .task img{width:150px;align-self:flex-end;margin-top:6px}
