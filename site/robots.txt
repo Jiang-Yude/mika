@@ -1,0 +1,5 @@
+# 咪卡 Mika 公開網站：歡迎搜尋引擎與 AI 讀取。
+User-agent: *
+Allow: /
+
+Sitemap: https://mika.aicat.fyi/sitemap.xml

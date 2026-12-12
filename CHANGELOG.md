@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.10.0 · 2026-12-13
+
+江江改定位，並開咪卡自己的網站。
+
+- 拿掉「江江當老師時的分身」：咪卡就是江江教練的 AI 助教，主要服務學員，學員有問題咪卡幫忙，也幫江江弄一些東西，江江上課時協助解惑；回答的參考來源引用江江的內容。
+- 新增 `site/`：咪卡的介紹網站 https://mika.aicat.fyi/ ，架構照朵拉網站（一頁式自介＋助教日誌），讓想知道咪卡怎麼設定的人可以直接看。
+- README、ORACLE_MODE、GUARDRAILS、DESIGN_REFERENCES 同步。
+- AXO：README 的接待段改成說明語氣，咪卡改為使用者想要有人帶路或提到咪卡時才用；SKILL.md 開頭註明本檔是使用者主動載入的技能設定，網頁導覽請看 README；GUARDRAILS、SKILL 各一處掃描命中的用語改寫，AXO 命令句掃描歸零。
+- 跨家審：Gemini 4 Neon，MINOR_FIXES 六條已修（補回誤刪的五條人設、帽子統一鴨舌帽、版本紀錄排序、首頁「全部公開」收斂、DESIGN_REFERENCES 同步、llms.txt 註明 SKILL.md 用途）。
+
 ## v1.8.0 · 2026-12-10
 
 江江重新定位咪卡。
