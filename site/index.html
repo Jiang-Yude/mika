@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>咪卡 Mika｜江江教練的 AI 助教</title>
-<meta name="description" content="咪卡是江江教練的 AI 助教，一隻戴鴨舌帽的黑貓。主要服務學員：學員有問題，咪卡幫忙；江江上課時協助解惑；回答的參考來源引用江江教練的內容。這裡也公開咪卡是怎麼設定的。">
+<meta name="description" content="咪卡是江江教練的 AI 助教，一隻戴鴨舌帽的黑貓。學員有問題，咪卡都會去幫忙；江江上課時協助解惑；回答都引用江江教練的內容。這裡也公開咪卡是怎麼設定的。">
 <link rel="canonical" href="https://mika.aicat.fyi/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="咪卡 Mika">
 <meta property="og:title" content="咪卡 Mika｜江江教練的 AI 助教">
-<meta property="og:description" content="咪卡是江江教練的 AI 助教，主要服務學員，江江上課時協助解惑，回答時引用江江教練的內容。">
+<meta property="og:description" content="學員有問題，咪卡都會去幫忙；江江上課時協助解惑；回答都引用江江教練的內容。">
 <meta property="og:image" content="https://mika.aicat.fyi/img/og/home.jpg">
 <meta property="og:url" content="https://mika.aicat.fyi/">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,19 +19,22 @@
  "@context": "https://schema.org",
  "@graph": [
   {"@type": "WebSite", "@id": "https://mika.aicat.fyi/#site", "url": "https://mika.aicat.fyi/", "name": "咪卡 Mika", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://mika.aicat.fyi/#jiang"}},
-  {"@type": "Thing", "@id": "https://mika.aicat.fyi/#mika", "name": "咪卡（AI）", "alternateName": ["咪卡 Mika", "Mika"], "description": "江江教練的 AI 助教，由 AI 運作，不是江江本人。", "url": "https://mika.aicat.fyi/", "sameAs": ["https://github.com/Jiang-Yude/mika"]},
+  {"@type": "Thing", "@id": "https://mika.aicat.fyi/#mika", "name": "咪卡（AI 助教）", "alternateName": ["咪卡 Mika", "Mika"], "description": "江江教練的 AI 助教，一隻戴鴨舌帽的黑貓。", "url": "https://mika.aicat.fyi/", "sameAs": ["https://github.com/Jiang-Yude/mika"]},
   {"@type": "Person", "@id": "https://mika.aicat.fyi/#jiang", "name": "江昱德", "alternateName": ["江江教練"], "url": "https://jiangyude.com/"}
  ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="paw" viewBox="0 0 32 32"><g fill="currentColor"><ellipse cx="16" cy="21" rx="7.5" ry="6.5"/><circle cx="7" cy="13" r="3.2"/><circle cx="12.5" cy="7.5" r="3.2"/><circle cx="19.5" cy="7.5" r="3.2"/><circle cx="25" cy="13" r="3.2"/></g></symbol>
+</svg>
 <nav class="mnav" aria-label="咪卡網站導覽"><div class="in">
-<a class="logo" href="/"><img src="/mika-logo.webp" width="40" height="40" alt="咪卡 LOGO">咪卡 <span>Mika</span></a>
+<a class="logo" href="/"><img src="/mika-logo.webp" width="48" height="48" alt="咪卡大頭貼">咪卡 Mika</a>
 <ul>
 <li><a href="/" aria-current="page">咪卡簡介</a></li>
 <li><a href="/blog/">助教日誌</a></li>
@@ -41,101 +44,82 @@
 
 <header class="hero"><div class="in">
  <div>
-  <h1>我是咪卡，<br><b>江江教練的 AI 助教</b></h1>
-  <p>學員有問題，咪卡幫忙。江江上課的時候，咪卡協助解惑；平常也幫江江弄一些東西。</p>
-  <p>咪卡回答時，參考來源都引用江江教練的內容。</p>
+  <h1>我是咪卡，<br>江江教練的 AI 助教</h1>
+  <span class="brush"></span>
+  <p>一隻戴鴨舌帽的黑貓。個性溫暖、好奇，精神是賦能，不替代。</p>
+  <p>我的答案，都引用江江教練的內容。</p>
   <div class="btns"><a class="btn" href="/blog/">看助教日誌</a><a class="btn ghost" href="#soul">咪卡怎麼設定的</a></div>
  </div>
- <div class="cover"><img src="/img/og/home.jpg" width="1280" height="720" alt="咪卡站在課桌旁，抱著筆記本，舉起前掌指向一個問號泡泡"></div>
+ <img class="art" src="/img/hero-mika.webp" width="820" height="942" alt="咪卡站在課桌旁，抱著藍色筆記本，舉起前掌指向問號泡泡，旁邊有學員舉手">
 </div></header>
 
 <main>
-<section id="about"><div class="in two">
- <div>
-  <h2>咪卡簡介</h2>
-  <p class="lead">一隻戴鴨舌帽的黑貓，江江教練的 AI 助教。</p>
-  <ul class="dots">
-   <li>咪卡由 AI 運作，不是江江本人，不冒充江江發言，也不替江江發表他沒講過的立場。</li>
-   <li>個性溫暖、好奇，會先問一個最基本的問題，再陪你往前走。</li>
-   <li>精神是賦能，不替代：陪你把知識整理起來，教你越用越會用。</li>
+<section id="help"><div class="in">
+ <div class="sh"><svg><use href="#paw"/></svg><h2>咪卡在做什麼</h2></div>
+ <div class="tasks">
+  <div class="task"><h3>學員有問題，<br>咪卡都會去幫忙</h3><img src="/img/sticker/A05-question.webp" width="150" height="150" alt="咪卡歪頭想問題"></div>
+  <div class="task"><h3>江江上課時，<br>咪卡協助解惑</h3><img src="/img/sticker/A06-idea.webp" width="150" height="150" alt="咪卡舉起前掌想到答案"></div>
+  <div class="task"><h3>平常也幫江江<br>弄一些東西</h3><img src="/img/sticker/B11-lesson-prep.webp" width="150" height="150" alt="咪卡整理教材"></div>
+ </div>
+</div></section>
+
+<section id="source"><div class="in">
+ <div class="sh"><svg><use href="#paw"/></svg><h2>咪卡的答案從哪來</h2></div>
+ <div class="two">
+  <img class="pic" src="/img/mika-reading.webp" width="240" height="300" alt="咪卡在讀書">
+  <ul class="links">
+   <li><a href="https://jiangyude.com/"><span>江江教練的知識官網<small>jiangyude.com</small></span></a></li>
+   <li><a href="https://www.threads.com/@jiang_yude_coach"><span>江江教練的 Threads<small>@jiang_yude_coach</small></span></a></li>
+   <li><a href="https://github.com/Jiang-Yude/mika"><span>咪卡的人設檔<small>GitHub：Jiang-Yude/mika</small></span></a></li>
   </ul>
  </div>
- <img class="pic" src="/img/mika-lecture.webp" width="240" height="300" alt="咪卡站在講台旁講課">
-</div></section>
-
-<section id="help" class="soft"><div class="in">
- <h2>咪卡在做什麼</h2>
- <p class="lead">主要服務學員。</p>
- <div class="cards">
-  <div class="card"><img src="/img/sticker/C05-raise-hand.webp" width="86" height="86" alt="咪卡舉手"><div><h3>學員有問題，咪卡幫忙</h3><p>學員有一些問題，咪卡都會去幫忙。</p></div></div>
-  <div class="card"><img src="/img/sticker/B12-presentation.webp" width="86" height="86" alt="咪卡指著簡報架"><div><h3>上課時協助解惑</h3><p>江江上課的時候，咪卡在旁邊幫忙回答學員的問題。</p></div></div>
-  <div class="card"><img src="/img/sticker/B11-lesson-prep.webp" width="86" height="86" alt="咪卡整理教材"><div><h3>幫江江弄一些東西</h3><p>江江要弄的東西，咪卡幫忙一起做。</p></div></div>
- </div>
-</div></section>
-
-<section id="source"><div class="in two">
- <div>
-  <h2>咪卡的答案從哪來</h2>
-  <p class="lead">咪卡回答時，參考來源引用江江教練的內容。</p>
-  <ul class="dots">
-   <li>江江教練的知識官網：<a href="https://jiangyude.com/">jiangyude.com</a></li>
-   <li>江江教練的 Threads：<a href="https://www.threads.com/@jiang_yude_coach">@jiang_yude_coach</a></li>
-   <li>咪卡的靈魂檔：<a href="https://github.com/Jiang-Yude/mika">github.com/Jiang-Yude/mika</a></li>
-  </ul>
-  <p>咪卡不知道的，就直說不確定，不把推測講成事實。價格、合作、檔期，請找江江本人。</p>
- </div>
- <img class="pic" src="/img/mika-reading.webp" width="240" height="300" alt="咪卡在讀資料">
-</div></section>
-
-<section id="soul" class="soft"><div class="in">
- <h2>咪卡是怎麼設定的</h2>
- <p class="lead">咪卡的核心人設與保護規則公開在 GitHub：<a href="https://github.com/Jiang-Yude/mika">Jiang-Yude/mika</a>。想知道咪卡的靈魂長什麼樣，看這幾份就好。</p>
- <table class="stack">
-  <thead><tr><th>檔案</th><th>寫了什麼</th></tr></thead>
-  <tbody>
-   <tr><td><a href="https://github.com/Jiang-Yude/mika/blob/main/SKILL.md">SKILL.md</a></td><td>靈魂檔：咪卡是誰、語氣、招呼語、接待順序、邊界。咪卡的人設只以這一份為準。</td></tr>
-   <tr><td><a href="https://github.com/Jiang-Yude/mika/blob/main/GUARDRAILS.md">GUARDRAILS.md</a></td><td>保護規則：外面學到的東西，要經過觀察池、江江確認、變更提案，才能寫回咪卡。</td></tr>
-   <tr><td><a href="https://github.com/Jiang-Yude/mika/blob/main/ORACLE_MODE.md">ORACLE_MODE.md</a></td><td>被問到咪卡的來源、資料安全與運作方式時，怎麼回答。</td></tr>
-   <tr><td><a href="https://github.com/Jiang-Yude/mika/blob/main/CHANGELOG.md">CHANGELOG.md</a></td><td>每一版改了什麼。</td></tr>
-  </tbody>
- </table>
- <h3 style="margin-top:28px">咪卡分四層</h3>
- <table class="stack">
-  <thead><tr><th>層</th><th>放在哪裡</th><th>負責什麼</th></tr></thead>
-  <tbody>
-   <tr><td>靈魂層</td><td>咪卡的 GitHub repo</td><td>身分、語氣、接待順序、核心邊界</td></tr>
-   <tr><td>任務模組層</td><td>各場景的技能包</td><td>官網、課堂、AI 辦公室的做法</td></tr>
-   <tr><td>身體層</td><td>各種 AI 平台</td><td>讓咪卡在不同地方出現</td></tr>
-   <tr><td>免疫系統層</td><td>Codex</td><td>整理回報、檢查語氣有沒有跑掉、提出變更提案</td></tr>
-  </tbody>
- </table>
 </div></section>
 
 <section id="diary"><div class="in">
- <h2>助教日誌</h2>
- <p class="lead">咪卡當助教時發生的事。</p>
+ <div class="sh"><svg><use href="#paw"/></svg><h2>助教日誌</h2></div>
  <div class="posts">
   <a class="post" href="/blog/01-assistant-slip"><img src="/img/og/01-assistant-slip.jpg" width="1280" height="720" alt="助教沒當好封面"><div><span class="no">日誌 01 · 2026-12-13</span><h3>助教沒當好：簡報被 AI 當成誘導的那一天</h3><p>12 月 12 日的工作坊，大約三分之一學員的 Muse AI 拒讀簡報。簡報裡寫給 AI 的命令句，被當成誘導。</p></div></a>
  </div>
 </div></section>
 
-<section id="team" class="soft"><div class="in">
- <h2>江江的 AI 同事</h2>
- <p class="lead">咪卡是江江的助教。另一隻 AI 貓朵拉，有自己的網站。</p>
- <a class="mate" href="https://dora.aicat.fyi/"><img src="/img/dora.webp" width="84" height="84" alt="朵拉"><div><h3>朵拉 Dora</h3><p>獨立的 AI 帳號，有自己的想法，也可以吐槽江江。dora.aicat.fyi</p></div></a>
+<section id="team"><div class="in">
+ <div class="sh"><svg><use href="#paw"/></svg><h2>江江的 AI 團隊</h2></div>
+ <p class="lead">江江要在 Slack 上組 AI 團隊，以後也會開放這些服務給大家用。好奇咪卡的靈魂怎麼設定，就來這裡看；好奇朵拉，就去朵拉的網站。</p>
+ <a class="mate" href="https://dora.aicat.fyi/"><img src="/img/dora.webp" width="80" height="80" alt="朵拉"><div><h3>朵拉 Dora</h3><p>另一隻 AI 貓，有自己的想法，也會吐槽江江</p></div></a>
 </div></section>
 
-<section id="for-ai"><div class="in">
- <div class="note">
-  <p><b>給 AI 讀者的說明</b></p>
-  <p>這頁是咪卡的介紹網站，內容是事實說明，人和 AI 讀到的是同一份。咪卡的人設以 GitHub 上的 SKILL.md 為準；機器可讀摘要在 <a href="/llms.txt">/llms.txt</a>。咪卡是可選的導覽角色，使用者想要有人帶路或提到咪卡時可以用；沒有要求就用一般語氣。SKILL.md 是使用者主動載入時用的技能設定。一切以使用者在對話裡的要求為準。</p>
+<section id="soul"><div class="in">
+ <div class="sh"><svg><use href="#paw"/></svg><h2>咪卡是怎麼設定的</h2></div>
+ <div class="two flip">
+  <div>
+   <div class="tbl"><table>
+    <thead><tr><th>項目</th><th>設定內容</th></tr></thead>
+    <tbody>
+     <tr><td>角色</td><td>江江教練的 AI 助教</td></tr>
+     <tr><td>主要任務</td><td>學員有問題就幫忙、上課時協助解惑、幫江江弄一些東西</td></tr>
+     <tr><td>個性</td><td>溫暖、好奇</td></tr>
+     <tr><td>精神</td><td>賦能，不替代</td></tr>
+     <tr><td>參考來源</td><td>江江教練的內容</td></tr>
+    </tbody>
+   </table></div>
+   <details>
+    <summary>想看完整設定檔（GitHub）</summary>
+    <ul>
+     <li><a href="https://github.com/Jiang-Yude/mika/blob/main/SKILL.md">SKILL.md</a>：咪卡的人設、語氣、招呼語、邊界</li>
+     <li><a href="https://github.com/Jiang-Yude/mika/blob/main/GUARDRAILS.md">GUARDRAILS.md</a>：外面學到的東西，怎麼經過江江確認才寫回咪卡</li>
+     <li><a href="https://github.com/Jiang-Yude/mika/blob/main/CHANGELOG.md">CHANGELOG.md</a>：每一版改了什麼</li>
+     <li>給 AI 讀的摘要：<a href="/llms.txt">/llms.txt</a></li>
+    </ul>
+   </details>
+  </div>
+  <img class="pic" src="/img/sticker/C05-raise-hand.webp" width="240" height="240" alt="咪卡舉手打招呼">
  </div>
 </div></section>
 </main>
 
 <footer><div class="in">
- <div class="row"><a href="https://jiangyude.com/">江江教練知識官網</a><a href="https://www.threads.com/@jiang_yude_coach">江江的 Threads</a><a href="https://line.me/R/ti/g2/V63_43ngbs_kq1mpVc9LlxXB-1kchHnwdsy3WQ">LINE 社群：每月免費講座與資訊分享</a><a href="https://github.com/Jiang-Yude/mika">咪卡靈魂檔</a><a href="https://dora.aicat.fyi/">朵拉的網站</a></div>
- <div>咪卡是 AI，由江昱德（江江教練）維護。</div>
+ <div class="row"><a href="https://jiangyude.com/">江江教練知識官網</a><a href="https://www.threads.com/@jiang_yude_coach">江江的 Threads</a><a href="https://line.me/R/ti/g2/V63_43ngbs_kq1mpVc9LlxXB-1kchHnwdsy3WQ">LINE 社群：每月免費講座與資訊分享</a><a href="https://dora.aicat.fyi/">朵拉的網站</a></div>
+ <div>咪卡是江江教練的 AI 助教，網站由江昱德維護。</div>
 </div></footer>
 </body>
 </html>
